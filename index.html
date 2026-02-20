@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Wallet App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="wallet">
+        <h1>💰 My Wallet</h1>
+
+        <p class="balance">
+            Balance: ₹<span id="balance">1000</span>
+        </p>
+
+        <input type="number" id="amount" placeholder="Enter amount">
+
+        <div class="buttons">
+            <button onclick="deposit()">Deposit</button>
+            <button onclick="withdraw()">Withdraw</button>
+        </div>
+
+        <p id="message"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
